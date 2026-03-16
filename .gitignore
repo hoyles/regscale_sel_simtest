@@ -1,0 +1,23 @@
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rout
+
+# Results and figures (large outputs - track selectively)
+results/*
+!results/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# Data (track input data explicitly if needed)
+data/input/*.rds
+data/input/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code local settings (keep shared settings)
+.vscode/launch.json
+.vscode/tasks.json

@@ -1,0 +1,13 @@
+{
+  "r.rterm.windows": "",
+  "r.bracketedPaste": true,
+  "r.sessionWatcher": true,
+  "[r]": {
+    "editor.formatOnSave": false,
+    "editor.tabSize": 2
+  },
+  "files.associations": {
+    "*.R": "r",
+    "*.Rmd": "rmd"
+  }
+}
